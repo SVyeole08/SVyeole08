@@ -62,6 +62,6 @@ I'm a student focused on **Machine Learning and Data Science**.
 
 ## Connect with Me
 
-[<img src="https://camo.githubusercontent.com/96ee947717c1e8475f72e95fe85a14cf3d1641c0c75e6dfa301bfb7463eadb50/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f582d2532333030303030302e7376673f7374796c653d666f722d7468652d6261646765266c6f676f3d78266c6f676f436f6c6f723d7768697465"/>](https://x.com/SV_yeole_022)
-[<img src="https://camo.githubusercontent.com/4e553d53f6e9f155a37afc70e7e1a66509e58d9fbf9594dbd0843163d3327268/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f4c696e6b6564496e2d2532333030373742352e7376673f7374796c653d666f722d7468652d6261646765266c6f676f3d6c696e6b6564696e266c6f676f436f6c6f723d7768697465"/>](https://www.linkedin.com/in/svyeole08/)
-[<img src="https://camo.githubusercontent.com/3dab650f25d56587b6218c5aa481ae7da43e1b66427a0c2cd3263685fc765b0d/68747470733a2f2f696d672e736869656c64732e696f2f62616467652f456d61696c2d4431343833363f7374796c653d666f722d7468652d6261646765266c6f676f3d676d61696c266c6f676f436f6c6f723d7768697465"/>](mailto:sarvadnyayeole.contact@gmail.com)
+[![X](https://img.shields.io/badge/X(twitter)-000000?logo=x&logoColor=white)](https://x.com/SV_yeole_022)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sarvadnyayeole)
+[![Mail](https://img.shields.io/badge/Gmail-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sarvadnyayeole.contact@gmail.com)
