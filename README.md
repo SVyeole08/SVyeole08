@@ -2,21 +2,19 @@
 
 I'm a student focused on **Machine Learning and Data Science**.
 
-[//]: # (---)
-
-[//]: # ()
-[//]: # (Gif)
-
-[//]: # ()
-[//]: # (---)
+[//]: # "---"
+[//]: #
+[//]: # "Gif"
+[//]: #
+[//]: # "---"
 
 ## What I'm working on
 
-* Machine Learning and model development
-* Data analysis and visualization
-* SQL and databases
-* Deploying ML applications
-* Learning Docker and better development workflows
+- Machine Learning and model development
+- Data analysis and visualization
+- SQL and databases
+- Deploying ML applications
+- Learning Docker and better development workflows
 
 ---
 
@@ -34,12 +32,12 @@ I'm a student focused on **Machine Learning and Data Science**.
 ![Matplotlib](https://img.shields.io/badge/Matplotlib-11557C.svg?style=for-the-badge&logo=matplotlib&logoColor=white)<br/>
 ![Seaborn](https://img.shields.io/badge/Seaborn-4c72b0.svg?style=for-the-badge)
 ![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white)
-![SciPy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white)
 
 ### Development & Deployment
 
 ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white)
 ![Streamlit](https://img.shields.io/badge/Streamlit-%23FE4B4B.svg?style=for-the-badge&logo=streamlit&logoColor=white)
+![FastAPI](https://img.shields.io/badge/fastapi-%23009688.svg?style=for-the-badge&logo=fastapi&logoColor=white)
 ![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)<br/>
 ![Render](https://img.shields.io/badge/render-%23000000.svg?style=for-the-badge&logo=render&logoColor=white)
 ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
@@ -62,6 +60,6 @@ I'm a student focused on **Machine Learning and Data Science**.
 
 ## Connect with Me
 
-[![X](https://img.shields.io/badge/X(twitter)-000000?logo=x&logoColor=white)](https://x.com/SV_yeole_022)
+[![X](<https://img.shields.io/badge/X(twitter)-000000?logo=x&logoColor=white>)](https://x.com/SV_yeole_022)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sarvadnyayeole)
 [![Mail](https://img.shields.io/badge/Gmail-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sarvadnyayeole.contact@gmail.com)
