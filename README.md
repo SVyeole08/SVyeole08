@@ -60,6 +60,6 @@ I'm a student focused on **Machine Learning and Data Science**.
 
 ## Connect with Me
 
-[![X](<https://img.shields.io/badge/X(twitter)-000000?logo=x&logoColor=white>)](https://x.com/SV_yeole_022)
+[![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/SV_yeole_022)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/sarvadnyayeole)
 [![Mail](https://img.shields.io/badge/Gmail-%23D14836.svg?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sarvadnyayeole.contact@gmail.com)
